@@ -1,0 +1,28 @@
+body {
+    background-color: chocolate;
+    margin: 0;
+    padding: 0;
+}
+
+.debut {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+
+}
+
+.debut button {
+
+    background-color: black;
+    color: white;
+    align-items: center;
+    display: inline-block;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+    justify-content: center;
+
+
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon premier projet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="debut"> 
+        <p>
+        <h1>Bienvenue sur mon site!!!</h1>
+        </p>
+        <h3>Accés au bibliothéque.</h3>
+
+        <button id="btn">Clique-moi pour voir la magie</button>
+    </div>
+    <script>
+
+        // Variables
+        let prenom = "Francoise";
+        let age = 21;
+
+        // Fonction
+        function saluer(nom, age) {
+        let statut;
+
+        if (age >= 18) {
+        statut = "majeur";
+        } else {
+        statut = "mineur";
+        }
+
+        return "Bonjour " + nom + ", vous avez " + age + " ans et vous etes " + statut + ".";
+        }
+
+
+        // Verification dans la console
+        if (age >= 18) {
+        console.log("Vous etes majeur.");
+        } else {
+        console.log("Vous etes mineur.");
+        }
+
+
+        // Manipulation du DOM
+        let btn = document.getElementById("btn");
+        let titre = document.getElementById("titre");
+        titre.style.color = "blue";
+
+
+        // Evenement
+        btn.addEventListener("click", function () {
+        prenom = prompt("Entrez votre prenom :");
+        age = Number(prompt("Entrez votre age :"));
+        alert(saluer(prenom, age));
+        });
+
+        </script>
+
+</body>
+
+</html>
